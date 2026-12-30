@@ -1,0 +1,98 @@
+[
+  {
+    "arxiv_id": "2303.11366",
+    "version": 4,
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "authors": [
+      "Noah Shinn",
+      "Federico Cassano",
+      "Edward Berman",
+      "Ashwin Gopinath",
+      "Karthik Narasimhan",
+      "Shunyu Yao"
+    ],
+    "submitted": "2023-03-20",
+    "note_zh": "把试错后的文字反思保存到情景记忆中，供下一次尝试参考。",
+    "url": "https://arxiv.org/abs/2303.11366v4"
+  },
+  {
+    "arxiv_id": "2304.03442",
+    "version": 2,
+    "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "authors": [
+      "Joon Sung Park",
+      "Joseph C. O'Brien",
+      "Carrie J. Cai",
+      "Meredith Ringel Morris",
+      "Percy Liang",
+      "Michael S. Bernstein"
+    ],
+    "submitted": "2023-04-07",
+    "note_zh": "把日常经历写入记忆，再提炼出高层反思，用检索到的信息规划行动。",
+    "url": "https://arxiv.org/abs/2304.03442v2"
+  },
+  {
+    "arxiv_id": "2305.10250",
+    "version": 3,
+    "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
+    "authors": [
+      "Wanjun Zhong",
+      "Lianghong Guo",
+      "Qiqi Gao",
+      "He Ye",
+      "Yanlin Wang"
+    ],
+    "submitted": "2023-05-17",
+    "note_zh": "根据时间和记忆的重要程度调整保留强度，探索长期对话中的遗忘和强化。",
+    "url": "https://arxiv.org/abs/2305.10250v3"
+  },
+  {
+    "arxiv_id": "2310.08560",
+    "version": 2,
+    "title": "MemGPT: Towards LLMs as Operating Systems",
+    "authors": [
+      "Charles Packer",
+      "Sarah Wooders",
+      "Kevin Lin",
+      "Vivian Fang",
+      "Shishir G. Patil",
+      "Ion Stoica",
+      "Joseph E. Gonzalez"
+    ],
+    "submitted": "2023-10-12",
+    "note_zh": "在不同层级之间调度记忆，让有限的上下文窗口支持长文档分析和多轮对话。",
+    "url": "https://arxiv.org/abs/2310.08560v2"
+  },
+  {
+    "arxiv_id": "2410.10813",
+    "version": 2,
+    "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+    "authors": [
+      "Di Wu",
+      "Hongwei Wang",
+      "Wenhao Yu",
+      "Yuwei Zhang",
+      "Kai-Wei Chang",
+      "Dong Yu"
+    ],
+    "submitted": "2024-10-14",
+    "note_zh": "从跨会话推理、时间推理、知识更新等五个方面评估对话助手的长期记忆。",
+    "url": "https://arxiv.org/abs/2410.10813v2"
+  },
+  {
+    "arxiv_id": "2502.12110",
+    "version": 11,
+    "title": "A-MEM: Agentic Memory for LLM Agents",
+    "authors": [
+      "Wujiang Xu",
+      "Zujie Liang",
+      "Kai Mei",
+      "Hang Gao",
+      "Juntao Tan",
+      "Yongfeng Zhang"
+    ],
+    "submitted": "2025-02-17",
+    "note_zh": "为新记忆生成结构化笔记，关联已有笔记，并随新信息更新旧记忆。",
+    "url": "https://arxiv.org/abs/2502.12110v11"
+  }
+]
